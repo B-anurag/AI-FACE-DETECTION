@@ -1,3 +1,7 @@
+# AI Face Detection
+
+AI Face Detection is a React-based web application that uses your webcam and face-api.js to detect faces in real time, draw face landmarks, and display facial expressions on a live video feed. It is a beginner-friendly computer vision project that demonstrates browser-based AI without a backend.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
